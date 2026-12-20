@@ -1,0 +1,1633 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A complete professional guide to TPO (Time Price Opportunity) and Market Profile: construction, key concepts, profile shapes, day types, charts, and trading applications.">
+  <meta name="theme-color" content="#f3f9f7">
+  <meta name="color-scheme" content="light">
+  <meta property="og:title" content="TPO - Time Price Opportunity | Market Profile Guide">
+  <meta property="og:description" content="Professional Market Profile guide with charts, examples, key metrics, and a practical trading checklist.">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="TPO - Market Profile Guide">
+  <meta name="twitter:description" content="Learn TPO/Market Profile with visual charts, worked examples, and practical context.">
+  <title>TPO - Time Price Opportunity | Complete Market Profile Guide</title>
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect rx='8' width='32' height='32' fill='%23f1f9f7'/%3E%3Crect x='6' y='7' width='3.5' height='3.5' rx='1' fill='%231a7f6b'/%3E%3Crect x='6' y='12' width='3.5' height='3.5' rx='1' fill='%231a7f6b' opacity='.7'/%3E%3Crect x='11' y='9' width='3.5' height='3.5' rx='1' fill='%232f6fed'/%3E%3Crect x='11' y='14' width='3.5' height='3.5' rx='1' fill='%232f6fed' opacity='.75'/%3E%3Crect x='16' y='12' width='3.5' height='3.5' rx='1' fill='%232f6fed' opacity='.6'/%3E%3Crect x='21' y='10' width='3.5' height='3.5' rx='1' fill='%23d97706' opacity='.85'/%3E%3C/svg%3E" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <!-- Top bar -->
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <div class="brand-mark">
+        <span class="brand-icon" aria-hidden="true">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect x="3" y="4" width="3" height="3" rx="0.5" fill="#1a7f6b"/>
+            <rect x="3" y="8" width="3" height="3" rx="0.5" fill="#1a7f6b" opacity="0.7"/>
+            <rect x="3" y="12" width="3" height="3" rx="0.5" fill="#1a7f6b" opacity="0.45"/>
+            <rect x="7" y="6" width="3" height="3" rx="0.5" fill="#2f6fed"/>
+            <rect x="7" y="10" width="3" height="3" rx="0.5" fill="#2f6fed" opacity="0.75"/>
+            <rect x="7" y="14" width="3" height="3" rx="0.5" fill="#2f6fed" opacity="0.5"/>
+            <rect x="11" y="8" width="3" height="3" rx="0.5" fill="#2f6fed" opacity="0.6"/>
+            <rect x="11" y="12" width="3" height="3" rx="0.5" fill="#2f6fed" opacity="0.85"/>
+            <rect x="15" y="10" width="3" height="3" rx="0.5" fill="#1a7f6b" opacity="0.55"/>
+            <rect x="18" y="7" width="3" height="3" rx="0.5" fill="#d97706" opacity="0.8"/>
+          </svg>
+        </span>
+        <span class="brand-name">Market Profile <span class="brand-accent">Guide</span></span>
+      </div>
+      <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false" aria-controls="mainNav">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="main-nav" id="mainNav" aria-label="Primary navigation">
+        <a href="#overview">Overview</a>
+        <a href="#construction">Construction</a>
+        <a href="#components">Key Components</a>
+        <a href="#numbers">By the Numbers</a>
+        <a href="#shapes">Shapes</a>
+        <a href="#day-types">Day Types</a>
+        <a href="#charts">Charts</a>
+        <a href="#trading">Trading</a>
+        <a href="#glossary" class="nav-pill">Glossary</a>
+      </nav>
+    </div>
+  </div>
+
+  <main id="main">
+  <!-- Hero -->
+  <header class="hero" id="top">
+    <div class="hero-bg" aria-hidden="true">
+      <div class="hero-grid"></div>
+      <div class="hero-glow hero-glow-a"></div>
+      <div class="hero-glow hero-glow-b"></div>
+    </div>
+    <div class="container hero-inner">
+      <div class="hero-copy">
+        <p class="eyebrow hero-eyebrow">
+          <span class="eyebrow-line"></span>
+          The Auction Market Framework
+        </p>
+        <p class="hero-kicker">Professional Market Profile reference</p>
+        <h1 class="hero-title">
+          <span class="hero-title-top">TPO</span>
+          <span class="hero-title-sub">Time Price Opportunity</span>
+        </h1>
+        <p class="hero-byline">Market Profile by <strong>InfinityAlgorithm</strong> <span class="byline-sep" aria-hidden="true">•</span> <span class="byline-name">ABDERRACHID HAFSI</span></p>
+        <p class="hero-lead">
+          A professional guide to <strong>Market Profile</strong> - the tool that organizes price action by 
+          <em>time</em>, not just price. Learn how TPO reveals where the market accepted value, where it 
+          rejected it, and how to read the ongoing auction with clarity and confidence.
+        </p>
+        <div class="hero-points" aria-label="Key takeaways">
+          <span class="hero-point"><span class="hero-point-dot" aria-hidden="true"></span>Read value, not just price</span>
+          <span class="hero-point"><span class="hero-point-dot" aria-hidden="true"></span>Spot acceptance &amp; rejection</span>
+          <span class="hero-point"><span class="hero-point-dot" aria-hidden="true"></span>Trade with objective references</span>
+        </div>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#overview">Explore the Guide</a>
+          <a class="btn btn-ghost" href="#charts">
+            <span>View chart examples</span>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14m-6-5 5 5-5 5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+        </div>
+        <div class="hero-stats" aria-label="Key TPO figures">
+          <div class="stat">
+            <span class="stat-value">30m</span>
+            <span class="stat-label">Standard period</span>
+          </div>
+          <div class="stat">
+            <span class="stat-value">70%</span>
+            <span class="stat-label">Typical value area</span>
+          </div>
+          <div class="stat">
+            <span class="stat-value">2</span>
+            <span class="stat-label">Periods form the IB</span>
+          </div>
+          <div class="stat">
+            <span class="stat-value">POC</span>
+            <span class="stat-label">The fairest price</span>
+          </div>
+        </div>
+        <p class="hero-note"><span class="hero-note-label">How to use</span>Scroll to learn the structure, then use the checklist to read any session objectively.</p>
+        <div class="hero-meta" aria-label="Guide details">
+          <span class="hero-meta-item"><strong>Includes:</strong> construction, value area, day types, setups</span>
+          <span class="hero-meta-item"><strong>Format:</strong> visual guide + practical checklist</span>
+          <span class="hero-meta-item"><strong>Level:</strong> beginner to advanced</span>
+        </div>
+      </div>
+      <div class="hero-visual" aria-label="Illustrative TPO profile chart">
+        <div class="profile-card">
+          <div class="profile-card-header">
+            <div>
+              <p class="profile-card-title">TPO Profile</p>
+              <p class="profile-card-sub">Illustrative session structure</p>
+            </div>
+            <div class="profile-card-badge"><span class="badge-dot"></span>Balanced day</div>
+          </div>
+          <div class="profile-chart">
+            <div class="profile-yaxis">
+              <span>104.50</span>
+              <span>104.25</span>
+              <span>104.00</span>
+              <span>103.75</span>
+              <span class="yaxis-poc">103.50 <small>POC</small></span>
+              <span>103.25</span>
+              <span>103.00</span>
+              <span>102.75</span>
+              <span>102.50</span>
+            </div>
+            <div class="profile-rows">
+              <div class="profile-row"><span class="price-tag">104.50</span><div class="letters"><span class="tpo tpo-single">K</span></div></div>
+              <div class="profile-row"><span class="price-tag">104.25</span><div class="letters"><span class="tpo tpo-single">K</span><span class="tpo">J</span></div></div>
+              <div class="profile-row va-edge-row"><span class="price-tag">104.00</span><div class="letters"><span class="tpo">J</span><span class="tpo">K</span><span class="tpo ib">B</span></div><span class="va-tag va-tag-top">VAH</span></div>
+              <div class="profile-row in-va"><span class="price-tag">103.75</span><div class="letters"><span class="tpo ib">A</span><span class="tpo ib">B</span><span class="tpo">I</span><span class="tpo">J</span></div></div>
+              <div class="profile-row in-va poc-row"><span class="price-tag">103.50</span><div class="letters"><span class="tpo ib">A</span><span class="tpo ib">B</span><span class="tpo">C</span><span class="tpo">H</span><span class="tpo">I</span></div><span class="poc-tag">POC</span></div>
+              <div class="profile-row in-va"><span class="price-tag">103.25</span><div class="letters"><span class="tpo ib">A</span><span class="tpo">C</span><span class="tpo">D</span><span class="tpo">G</span><span class="tpo">H</span></div></div>
+              <div class="profile-row va-edge-row"><span class="price-tag">103.00</span><div class="letters"><span class="tpo ib">A</span><span class="tpo">C</span><span class="tpo">D</span><span class="tpo">G</span></div><span class="va-tag va-tag-bot">VAL</span></div>
+              <div class="profile-row"><span class="price-tag">102.75</span><div class="letters"><span class="tpo">D</span><span class="tpo">E</span><span class="tpo">F</span></div></div>
+              <div class="profile-row"><span class="price-tag">102.50</span><div class="letters"><span class="tpo tpo-single">E</span></div></div>
+            </div>
+          </div>
+          <div class="profile-legend">
+            <span class="legend-item"><span class="swatch swatch-ib"></span>Initial Balance (A-B)</span>
+            <span class="legend-item"><span class="swatch swatch-va"></span>Value Area</span>
+            <span class="legend-item"><span class="swatch swatch-single"></span>Single print</span>
+          </div>
+        </div>
+      </div>
+    </div>
+    <a class="scroll-hint" href="#overview" aria-label="Scroll to content">
+      <span>Scroll</span>
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 5v14m-5-5 5 5 5-5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+    </a>
+  </header>
+  <!-- Overview -->
+  <section class="section section-soft section-anchor reveal" id="overview">
+    <div class="container">
+      <div class="section-header section-header-split">
+        <div>
+          <p class="eyebrow"><span class="eyebrow-line"></span>01 / Overview</p>
+          <h2 class="section-title">What is <span class="text-accent">TPO</span>?</h2>
+        </div>
+        <p class="section-lead">TPO (Time Price Opportunity) is the building block of the <strong>Market Profile</strong>, a charting method developed by <strong>J. Peter Steidlmayer</strong> at the Chicago Board of Trade in the 1980s. Instead of plotting price only against time on the x-axis, Market Profile plots price against <em>the time spent at each price</em>.</p>
+      </div>
+
+      <div class="overview-grid">
+        <div class="overview-main card">
+          <h3>The core idea: the market is an auction</h3>
+          <p>Market Profile treats price movement as a two-way auction. The market moves up to find sellers and down to find buyers. When it finds an area where both sides agree to trade, it <strong>accepts</strong> that price and spends time there. When it finds prices that are too high or too low, it <strong>rejects</strong> them quickly.</p>
+          <p>TPO makes this auction visible. Each letter on the profile represents a block of time that traded at a price. A long row of letters means the market spent time there and found <em>value</em>. A short row of single letters means the market moved away quickly - it found <em>rejection</em>.</p>
+          <p class="overview-extra">This is why TPO is powerful for context: it separates <strong>busy prices</strong> from <strong>visited prices</strong>. Two sessions can end at the same close, but their profiles can tell completely different stories about conviction, balance, and who was in control.</p>
+          <div class="quote-block">
+            <div class="quote-mark" aria-hidden="true">“</div>
+            <p><strong>Price tells you what happened. Time tells you how much the market cared.</strong> TPO combines both to show where real business was done.</p>
+          </div>
+        </div>
+
+        <div class="overview-side">
+          <div class="card mini-card">
+            <div class="mini-card-icon icon-teal">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="8" stroke="currentColor" stroke-width="1.6"/><path d="M12 7v5l3 2" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+            </div>
+            <div>
+              <h4>Time</h4>
+              <p>Measures how long the market traded at a price. More time = more acceptance and fair value.</p>
+            </div>
+          </div>
+          <div class="card mini-card">
+            <div class="mini-card-icon icon-blue">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 7h10v10H7z" stroke="currentColor" stroke-width="1.6"/><path d="M7 12h10M12 7v10" stroke="currentColor" stroke-width="1.6"/></svg>
+            </div>
+            <div>
+              <h4>Price</h4>
+              <p>The levels where the auction took place. Price is the advertisement; time is the response.</p>
+            </div>
+          </div>
+          <div class="card mini-card">
+            <div class="mini-card-icon icon-amber">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3v18M5 9l7-6 7 6M7 21h10" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+            </div>
+            <div>
+              <h4>Opportunity</h4>
+              <p>Every time a period trades at a price, the market creates an opportunity for business there.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="why-grid">
+        <div class="why-card">
+          <p class="why-num">01</p>
+          <h4>See fair value</h4>
+          <p>Identify the price area where the market agreed and did the most business (the Value Area and POC).</p>
+        </div>
+        <div class="why-card">
+          <p class="why-num">02</p>
+          <h4>Read context</h4>
+          <p>Understand whether the market is balancing, trending, or breaking out - not just where price is.</p>
+        </div>
+        <div class="why-card">
+          <p class="why-num">03</p>
+          <h4>Plan better trades</h4>
+          <p>Anchor entries, targets, and risk to objective reference points used by professional auction traders.</p>
+        </div>
+        <div class="why-card">
+          <p class="why-num">04</p>
+          <h4>Spot rejection</h4>
+          <p>Single prints, tails, and poor highs/lows reveal where price was rejected and may act as future reference.</p>
+        </div>
+      </div>
+
+      <div class="audience-strip card">
+        <div class="audience-head">
+          <p class="calc-label">Who uses TPO</p>
+          <h3>Built for reading context, not predicting headlines</h3>
+        </div>
+        <div class="audience-grid">
+          <div class="audience-item">
+            <h4>Futures traders</h4>
+            <p>To map session value, track initiative vs. responsive activity, and plan around objective references.</p>
+          </div>
+          <div class="audience-item">
+            <h4>Day &amp; swing traders</h4>
+            <p>To frame entries around VAH/VAL/POC and understand whether price is accepted or rejected.</p>
+          </div>
+          <div class="audience-item">
+            <h4>Market analysts</h4>
+            <p>To compare sessions, see value migration, and explain market behavior beyond a simple candle chart.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Construction -->
+  <section class="section section-anchor reveal" id="construction">
+    <div class="container">
+      <div class="section-header section-header-split">
+        <div>
+          <p class="eyebrow"><span class="eyebrow-line"></span>02 / Construction</p>
+          <h2 class="section-title">How a TPO profile is <span class="text-accent">built</span></h2>
+        </div>
+        <p class="section-lead">A profile is built period by period. Each period is assigned a letter. Whenever price trades at a level during that period, the letter is printed at that level. The result is a distribution that shows where time was spent.</p>
+      </div>
+
+      <div class="build-layout">
+        <div class="build-steps">
+          <div class="step">
+            <div class="step-num">1</div>
+            <div class="step-body">
+              <h4>Choose the period size</h4>
+              <p>The classic setting is <strong>30 minutes</strong> per period. Each period gets a letter: A, B, C, D... (and a, b, c... if the session is long). Some traders use 15-minute periods for more detail.</p>
+            </div>
+          </div>
+          <div class="step">
+            <div class="step-num">2</div>
+            <div class="step-body">
+              <h4>Define the price scale (tick size)</h4>
+              <p>The vertical axis is divided into equal price increments (ticks). The increment should be meaningful for the instrument - too small makes the profile noisy, too large hides structure.</p>
+            </div>
+          </div>
+          <div class="step">
+            <div class="step-num">3</div>
+            <div class="step-body">
+              <h4>Print a letter for every price touched</h4>
+              <p>During period A, every price level that trades receives an "A". During period B, every level that trades receives a "B", placed to the right of existing letters. A letter is printed once per period per price, no matter how many trades occur.</p>
+            </div>
+          </div>
+          <div class="step">
+            <div class="step-num">4</div>
+            <div class="step-body">
+              <h4>Let the distribution form</h4>
+              <p>As the session progresses, the profile grows into a shape. Fat areas show acceptance (value). Thin areas show rejection. The shape tells the story of the day's auction.</p>
+            </div>
+          </div>
+          <div class="step">
+            <div class="step-num">5</div>
+            <div class="step-body">
+              <h4>Mark the key references</h4>
+              <p>After the structure forms, identify the <strong>Initial Balance</strong>, <strong>POC</strong>, <strong>Value Area (VAH/VAL)</strong>, range extremes, and any single prints. These become your map for the session.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="build-visual card">
+          <div class="build-visual-header">
+            <p class="build-visual-title">Building a profile, period by period</p>
+            <div class="build-tabs" role="tablist" aria-label="Profile build steps">
+              <button class="build-tab active" role="tab" aria-selected="true" data-step="1">A</button>
+              <button class="build-tab" role="tab" aria-selected="false" data-step="2">A+B</button>
+              <button class="build-tab" role="tab" aria-selected="false" data-step="3">A-C</button>
+              <button class="build-tab" role="tab" aria-selected="false" data-step="4">Full</button>
+            </div>
+          </div>
+          <div class="build-demo" id="buildDemo">
+            <div class="demo-row"><span class="demo-price">101.00</span><div class="demo-cells" data-row="101.00"></div></div>
+            <div class="demo-row"><span class="demo-price">100.75</span><div class="demo-cells" data-row="100.75"></div></div>
+            <div class="demo-row"><span class="demo-price">100.50</span><div class="demo-cells" data-row="100.50"></div></div>
+            <div class="demo-row"><span class="demo-price">100.25</span><div class="demo-cells" data-row="100.25"></div></div>
+            <div class="demo-row"><span class="demo-price">100.00</span><div class="demo-cells" data-row="100.00"></div></div>
+            <div class="demo-row"><span class="demo-price">99.75</span><div class="demo-cells" data-row="99.75"></div></div>
+            <div class="demo-row"><span class="demo-price">99.50</span><div class="demo-cells" data-row="99.50"></div></div>
+            <div class="demo-row"><span class="demo-price">99.25</span><div class="demo-cells" data-row="99.25"></div></div>
+          </div>
+          <p class="build-caption" id="buildCaption"><strong>Period A (open):</strong> The first 30 minutes set the opening range. Letters A mark every price traded.</p>
+          <div class="build-note">
+            <span class="build-note-dot"></span>
+            <span><strong>Tip:</strong> Click the period buttons above to see the profile grow.</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="build-facts">
+        <div class="fact-card">
+          <p class="fact-label">Period letters</p>
+          <p class="fact-value">A, B, C...</p>
+          <p class="fact-text">Each letter represents one time block (commonly 30 minutes). If the session is long, lettering continues (a, b, c...).</p>
+        </div>
+        <div class="fact-card">
+          <p class="fact-label">One print rule</p>
+          <p class="fact-value">1 letter / period / price</p>
+          <p class="fact-text">A level gets the period's letter only once, even if price trades there many times. TPO measures time presence, not volume.</p>
+        </div>
+        <div class="fact-card">
+          <p class="fact-label">Initial Balance</p>
+          <p class="fact-value">A + B</p>
+          <p class="fact-text">The first two periods define the early range. Its width often hints at whether the day will be rotational or expansive.</p>
+        </div>
+        <div class="fact-card">
+          <p class="fact-label">What to read</p>
+          <p class="fact-value">Shape + Location</p>
+          <p class="fact-text">The profile's shape shows balance; where value forms relative to prior sessions shows direction and conviction.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Key Components -->
+  <section class="section section-soft section-anchor reveal" id="components">
+    <div class="container">
+      <div class="section-header section-header-split">
+        <div>
+          <p class="eyebrow"><span class="eyebrow-line"></span>03 / Key Components</p>
+          <h2 class="section-title">The anatomy of a <span class="text-accent">profile</span></h2>
+        </div>
+        <p class="section-lead">Every TPO profile is made of a few essential reference points. Master these and you can read any Market Profile, on any market, on any timeframe.</p>
+      </div>
+
+      <div class="components-grid">
+        <article class="component-card card">
+          <div class="component-head">
+            <span class="component-pill pill-teal">POC</span>
+            <h3>Point of Control</h3>
+          </div>
+          <p>The single price level with the <strong>most TPOs</strong> (the longest row). It is the price where the market spent the most time and did the most business - the "fairest" price of the session.</p>
+          <ul class="component-list">
+            <li>Acts as a magnet: price often revisits the POC.</li>
+            <li>Signals balance when price stays around it.</li>
+            <li>A migrating POC suggests trend/initiative activity.</li>
+          </ul>
+        </article>
+
+        <article class="component-card card">
+          <div class="component-head">
+            <span class="component-pill pill-blue">VA</span>
+            <h3>Value Area (VAH / VAL)</h3>
+          </div>
+          <p>The range of prices where approximately <strong>70% of the session's TPOs</strong> occurred. It represents the zone of accepted value.</p>
+          <ul class="component-list">
+            <li><strong>VAH</strong> - Value Area High: upper boundary of accepted value.</li>
+            <li><strong>VAL</strong> - Value Area Low: lower boundary of accepted value.</li>
+            <li>Prices outside the VA are considered "unfair" or stretched.</li>
+          </ul>
+        </article>
+
+        <article class="component-card card">
+          <div class="component-head">
+            <span class="component-pill pill-amber">IB</span>
+            <h3>Initial Balance</h3>
+          </div>
+          <p>The range formed during the <strong>first two periods</strong> of the session (traditionally A + B, the first hour). It reflects the early auction set by local participants.</p>
+          <ul class="component-list">
+            <li>A narrow IB often leads to range extension.</li>
+            <li>A wide IB can signal a balanced, rotational day.</li>
+            <li>IB extensions measure how far initiative moves travel.</li>
+          </ul>
+        </article>
+
+        <article class="component-card card">
+          <div class="component-head">
+            <span class="component-pill pill-rose">R/E</span>
+            <h3>Range Extension</h3>
+          </div>
+          <p>Any price movement <strong>beyond the Initial Balance</strong>. It shows that longer-timeframe or directional participants entered the auction and pushed price away from the opening range.</p>
+          <ul class="component-list">
+            <li>Single extension = one-sided initiative.</li>
+            <li>Double extension = both sides active (often more balanced).</li>
+            <li>Measured in IB multiples (1x, 2x, etc.).</li>
+          </ul>
+        </article>
+
+        <article class="component-card card">
+          <div class="component-head">
+            <span class="component-pill pill-slate">SP</span>
+            <h3>Single Prints</h3>
+          </div>
+          <p>A price level (or zone) where only <strong>one period's letter</strong> appears - a "thin" spot in the profile. The market moved through it quickly, leaving behind an area of inefficiency.</p>
+          <ul class="component-list">
+            <li>Represent rapid, one-directional movement.</li>
+            <li>Often revisited later as the market "repairs" the auction.</li>
+            <li>A run of single prints is called a <em>single-print tail</em> or gap in time.</li>
+          </ul>
+        </article>
+
+        <article class="component-card card">
+          <div class="component-head">
+            <span class="component-pill pill-indigo">Tails</span>
+            <h3>Buying &amp; Selling Tails</h3>
+          </div>
+          <p>Single-print extremes at the top or bottom of a profile. A tail shows strong <strong>rejection</strong> - the market auctioned there briefly and was pushed back aggressively.</p>
+          <ul class="component-list">
+            <li><strong>Buying tail</strong> (bottom): sellers tried lower, buyers rejected.</li>
+            <li><strong>Selling tail</strong> (top): buyers tried higher, sellers rejected.</li>
+            <li>Tails of 2+ TPOs are considered meaningful by many traders.</li>
+          </ul>
+        </article>
+      </div>
+
+      <!-- Value area calc callout -->
+      <div class="calc-callout card">
+        <div class="calc-callout-left">
+          <p class="calc-label">How the 70% Value Area is calculated</p>
+          <h3>A simple, mechanical process</h3>
+          <p>The Value Area is not subjective. It is built around the POC by expanding up and down to include the most TPOs until ~70% of the session's total TPOs are inside.</p>
+        </div>
+        <div class="calc-steps">
+          <div class="calc-step"><span class="calc-n">1</span><span>Find the <strong>POC</strong> (longest row).</span></div>
+          <div class="calc-step"><span class="calc-n">2</span><span>Compare the two prices just above and below the current VA (start with the POC row).</span></div>
+          <div class="calc-step"><span class="calc-n">3</span><span>Add the <strong>larger</strong> of the two to the Value Area (include both if equal, per your convention).</span></div>
+          <div class="calc-step"><span class="calc-n">4</span><span>Repeat until the VA contains about <strong>70%</strong> of all TPOs in the profile.</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- By the Numbers / Data -->
+  <section class="section section-soft section-anchor reveal" id="numbers">
+    <div class="container">
+      <div class="section-header section-header-split">
+        <div>
+          <p class="eyebrow"><span class="eyebrow-line"></span>04 / By the Numbers</p>
+          <h2 class="section-title">TPO at a <span class="text-accent">glance</span></h2>
+        </div>
+        <p class="section-lead">A quick data snapshot of the numbers traders use most when reading a Market Profile. These are common conventions - always adapt settings to your instrument and session.</p>
+      </div>
+
+      <div class="numbers-grid">
+        <div class="number-card card">
+          <div class="number-top">
+            <span class="number-icon icon-teal" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M12 7v5l3 2" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/><circle cx="12" cy="12" r="8" stroke="currentColor" stroke-width="1.7"/></svg>
+            </span>
+            <span class="number-badge">Time</span>
+          </div>
+          <p class="number-value">30 <small>min</small></p>
+          <h3>Standard period</h3>
+          <p class="number-text">The classic TPO period. Many intraday profiles use 30-minute letters (A, B, C...). Shorter periods like 15 minutes add detail; longer periods smooth noise.</p>
+        </div>
+
+        <div class="number-card card">
+          <div class="number-top">
+            <span class="number-icon icon-blue" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M4 18h16M7 15V9m5 6V6m5 9v-4" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+            </span>
+            <span class="number-badge badge-blue">Value</span>
+          </div>
+          <p class="number-value">70<small>%</small></p>
+          <h3>Value Area coverage</h3>
+          <p class="number-text">The Value Area is built to contain about 70% of all TPOs. This highlights where the market accepted price and did the bulk of its business.</p>
+        </div>
+
+        <div class="number-card card">
+          <div class="number-top">
+            <span class="number-icon icon-amber" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M7 7h10v10H7z" stroke="currentColor" stroke-width="1.7"/><path d="M7 12h10" stroke="currentColor" stroke-width="1.7"/></svg>
+            </span>
+            <span class="number-badge badge-amber">Structure</span>
+          </div>
+          <p class="number-value">2 <small>periods</small></p>
+          <h3>Initial Balance</h3>
+          <p class="number-text">The first two periods (A+B) form the Initial Balance - commonly the first hour. It sets the early range used to measure extension and day type.</p>
+        </div>
+
+        <div class="number-card card">
+          <div class="number-top">
+            <span class="number-icon icon-rose" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M12 4v16m-6-6 6 6 6-6" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+            </span>
+            <span class="number-badge badge-rose">Context</span>
+          </div>
+          <p class="number-value">1 <small>POC</small></p>
+          <h3>Fairest price per session</h3>
+          <p class="number-text">The Point of Control is the single price with the most TPOs. It acts as a reference magnet and helps you judge balance, migration, and acceptance.</p>
+        </div>
+      </div>
+
+      <div class="data-panels">
+        <div class="card data-panel">
+          <div class="data-panel-head">
+            <h3>What the profile measures (and what it doesn't)</h3>
+            <p>A clear distinction that prevents common reading mistakes.</p>
+          </div>
+          <div class="compare-table-wrap">
+            <table class="compare-table">
+              <thead>
+                <tr>
+                  <th>Metric</th>
+                  <th>What it tells you</th>
+                  <th>What it does NOT tell you</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>TPO count</strong></td>
+                  <td>How long the market traded at a price (time/acceptance).</td>
+                  <td>How much volume or how many contracts traded there.</td>
+                </tr>
+                <tr>
+                  <td><strong>POC</strong></td>
+                  <td>The price with the greatest time acceptance in the session.</td>
+                  <td>A guaranteed reversal point or a buy/sell signal.</td>
+                </tr>
+                <tr>
+                  <td><strong>Value Area</strong></td>
+                  <td>The zone where ~70% of time-based activity occurred.</td>
+                  <td>A promise that price will stay inside it.</td>
+                </tr>
+                <tr>
+                  <td><strong>Single prints</strong></td>
+                  <td>Fast movement / low acceptance through a price zone.</td>
+                  <td>That the gap must be filled immediately.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="card data-panel data-panel-accent">
+          <div class="data-panel-head">
+            <h3>Quick reading metrics</h3>
+            <p>Useful numbers to note when you review a session.</p>
+          </div>
+          <div class="metric-list">
+            <div class="metric-row">
+              <span class="metric-name">IB range</span>
+              <span class="metric-desc">Distance between IB high and IB low (baseline for extensions).</span>
+            </div>
+            <div class="metric-row">
+              <span class="metric-name">Range extension</span>
+              <span class="metric-desc">How far price traveled beyond IB (e.g., 0.5x, 1x, 2x IB).</span>
+            </div>
+            <div class="metric-row">
+              <span class="metric-name">POC location</span>
+              <span class="metric-desc">Upper, middle, or lower profile - hints at bias and balance.</span>
+            </div>
+            <div class="metric-row">
+              <span class="metric-name">VA width</span>
+              <span class="metric-desc">Narrow VA = concentrated value; wide VA = broader agreement.</span>
+            </div>
+            <div class="metric-row">
+              <span class="metric-name">Value migration</span>
+              <span class="metric-desc">Compare today's VA/POC to yesterday's: higher, lower, or overlapping.</span>
+            </div>
+            <div class="metric-row">
+              <span class="metric-name">TPO count above/below POC</span>
+              <span class="metric-desc">A quick way to see if the profile is top-heavy or bottom-heavy.</span>
+            </div>
+          </div>
+          <div class="data-source-note">
+            <strong>Note on "data":</strong> Market Profile values are session-specific. The numbers above are standard conventions (30-minute periods, ~70% value area, A+B initial balance) used as a practical reading framework.
+          </div>
+        </div>
+      </div>
+
+      <div class="snapshot-grid">
+        <div class="card data-panel">
+          <div class="data-panel-head">
+            <h3>Illustrative session snapshot</h3>
+            <p>Example data from a balanced profile (like the hero chart) to show how traders summarize a session.</p>
+          </div>
+          <div class="snapshot-stats">
+            <div class="snapshot-stat">
+              <span class="snapshot-label">Session type</span>
+              <span class="snapshot-value">Balanced / Normal</span>
+            </div>
+            <div class="snapshot-stat">
+              <span class="snapshot-label">Initial Balance (A+B)</span>
+              <span class="snapshot-value">103.00 – 103.75</span>
+            </div>
+            <div class="snapshot-stat">
+              <span class="snapshot-label">POC</span>
+              <span class="snapshot-value">103.50</span>
+            </div>
+            <div class="snapshot-stat">
+              <span class="snapshot-label">Value Area (VAH / VAL)</span>
+              <span class="snapshot-value">104.00 / 103.00</span>
+            </div>
+            <div class="snapshot-stat">
+              <span class="snapshot-label">VA width</span>
+              <span class="snapshot-value">1.00</span>
+            </div>
+            <div class="snapshot-stat">
+              <span class="snapshot-label">Range extension</span>
+              <span class="snapshot-value">Upside to 104.50 (above IB)</span>
+            </div>
+            <div class="snapshot-stat">
+              <span class="snapshot-label">Single prints</span>
+              <span class="snapshot-value">104.50 / 102.50 (edges)</span>
+            </div>
+            <div class="snapshot-stat">
+              <span class="snapshot-label">Reading</span>
+              <span class="snapshot-value">Value accepted mid-range; edges rejected</span>
+            </div>
+          </div>
+          <p class="snapshot-footnote">*Illustrative example for education. Real profiles depend on instrument tick size, session, and data feed.</p>
+        </div>
+
+        <div class="card data-panel">
+          <div class="data-panel-head">
+            <h3>Period lettering example (30-min)</h3>
+            <p>A common intraday lettering scheme. Exact times vary by market and session.</p>
+          </div>
+          <div class="compare-table-wrap">
+            <table class="compare-table period-table">
+              <thead>
+                <tr>
+                  <th>Letter</th>
+                  <th>Example time</th>
+                  <th>Role</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr><td><strong>A</strong></td><td>9:30 – 10:00</td><td>Opening auction / IB start</td></tr>
+                <tr><td><strong>B</strong></td><td>10:00 – 10:30</td><td>IB completes (A+B)</td></tr>
+                <tr><td><strong>C</strong></td><td>10:30 – 11:00</td><td>Range extension / development</td></tr>
+                <tr><td><strong>D–G</strong></td><td>11:00 – 1:00</td><td>Mid-session structure</td></tr>
+                <tr><td><strong>H–J</strong></td><td>1:00 – 2:30</td><td>Late-session adjustment</td></tr>
+                <tr><td><strong>K+</strong></td><td>2:30 – close</td><td>Closing auction / settlement</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+
+      <div class="key-metrics">
+        <div class="metrics-header">
+          <p class="sub-eyebrow">Metrics to track</p>
+          <h3>Key profile metrics</h3>
+          <p>These simple measurements turn a visual profile into objective data you can compare from session to session.</p>
+        </div>
+        <div class="metrics-grid">
+          <div class="card metric-card">
+            <div class="metric-card-top">
+              <span class="metric-kicker">Range</span>
+              <span class="metric-chip">IB</span>
+            </div>
+            <h4>IB Range</h4>
+            <p>The price distance between Initial Balance High and Low. Use it as the session's baseline ruler.</p>
+            <div class="metric-formula"><strong>Formula:</strong> IB High − IB Low</div>
+          </div>
+          <div class="card metric-card">
+            <div class="metric-card-top">
+              <span class="metric-kicker">Extension</span>
+              <span class="metric-chip metric-chip-blue">Directional</span>
+            </div>
+            <h4>Extension Multiple</h4>
+            <p>Shows how far initiative activity traveled beyond the IB. Helpful for classifying trend strength.</p>
+            <div class="metric-formula"><strong>Example:</strong> 1x IB = moderate, 2x+ = strong</div>
+          </div>
+          <div class="card metric-card">
+            <div class="metric-card-top">
+              <span class="metric-kicker">Participation</span>
+              <span class="metric-chip metric-chip-amber">Value</span>
+            </div>
+            <h4>VA Width</h4>
+            <p>The distance between VAH and VAL. Narrow value means concentrated agreement; wide value means broader negotiation.</p>
+            <div class="metric-formula"><strong>Formula:</strong> VAH − VAL</div>
+          </div>
+          <div class="card metric-card">
+            <div class="metric-card-top">
+              <span class="metric-kicker">Location</span>
+              <span class="metric-chip metric-chip-rose">Bias</span>
+            </div>
+            <h4>POC / Close Position</h4>
+            <p>Where POC and close sit inside the day's range gives context about control and whether value was gained or lost.</p>
+            <div class="metric-formula"><strong>Read:</strong> upper / middle / lower third</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Profile Shapes -->
+  <section class="section section-anchor reveal" id="shapes">
+    <div class="container">
+      <div class="section-header section-header-split">
+        <div>
+          <p class="eyebrow"><span class="eyebrow-line"></span>05 / Profile Shapes</p>
+          <h2 class="section-title">Shapes tell the <span class="text-accent">story</span></h2>
+        </div>
+        <p class="section-lead">The shape of a completed profile reveals who was in control - buyers, sellers, or both. Learning to recognize shapes gives you instant context about the market's balance and the likely next move.</p>
+      </div>
+
+      <div class="shapes-grid">
+        <article class="shape-card card">
+          <div class="shape-visual">
+            <svg viewBox="0 0 160 160" width="160" height="160" aria-label="D-shaped profile illustration">
+              <rect x="0" y="0" width="160" height="160" rx="12" fill="#f7faf9"/>
+              <!-- D shape / normal distribution -->
+              <g fill="#2f6fed" opacity="0.85">
+                <rect x="68" y="22" width="10" height="10" rx="2"/>
+                <rect x="62" y="34" width="10" height="10" rx="2"/><rect x="74" y="34" width="10" height="10" rx="2"/>
+                <rect x="56" y="46" width="10" height="10" rx="2"/><rect x="68" y="46" width="10" height="10" rx="2"/><rect x="80" y="46" width="10" height="10" rx="2"/>
+                <rect x="50" y="58" width="10" height="10" rx="2"/><rect x="62" y="58" width="10" height="10" rx="2"/><rect x="74" y="58" width="10" height="10" rx="2"/><rect x="86" y="58" width="10" height="10" rx="2"/>
+                <rect x="44" y="70" width="10" height="10" rx="2"/><rect x="56" y="70" width="10" height="10" rx="2"/><rect x="68" y="70" width="10" height="10" rx="2"/><rect x="80" y="70" width="10" height="10" rx="2"/><rect x="92" y="70" width="10" height="10" rx="2"/>
+                <rect x="50" y="82" width="10" height="10" rx="2"/><rect x="62" y="82" width="10" height="10" rx="2"/><rect x="74" y="82" width="10" height="10" rx="2"/><rect x="86" y="82" width="10" height="10" rx="2"/>
+                <rect x="56" y="94" width="10" height="10" rx="2"/><rect x="68" y="94" width="10" height="10" rx="2"/><rect x="80" y="94" width="10" height="10" rx="2"/>
+                <rect x="62" y="106" width="10" height="10" rx="2"/><rect x="74" y="106" width="10" height="10" rx="2"/>
+                <rect x="68" y="118" width="10" height="10" rx="2"/>
+              </g>
+              <line x1="30" y1="70" x2="130" y2="70" stroke="#1a7f6b" stroke-width="1.5" stroke-dasharray="4 3"/>
+              <text x="132" y="73" font-size="8" fill="#1a7f6b" font-family="Cairo, sans-serif" font-weight="700">POC</text>
+            </svg>
+          </div>
+          <div class="shape-body">
+            <p class="shape-tag">Balanced</p>
+            <h3>D-Shaped (Normal)</h3>
+            <p>A bell-curve distribution with the widest point in the middle. It signals a <strong>balanced market</strong> where both buyers and sellers agreed on value. Common on normal, rotational days.</p>
+            <p class="shape-meaning"><strong>Meaning:</strong> equilibrium / consolidation. Expect mean reversion inside the value area.</p>
+          </div>
+        </article>
+
+        <article class="shape-card card">
+          <div class="shape-visual">
+            <svg viewBox="0 0 160 160" width="160" height="160" aria-label="P-shaped profile illustration">
+              <rect x="0" y="0" width="160" height="160" rx="12" fill="#f7faf9"/>
+              <g fill="#1a7f6b" opacity="0.85">
+                <!-- upper fat area (P) -->
+                <rect x="56" y="22" width="10" height="10" rx="2"/><rect x="68" y="22" width="10" height="10" rx="2"/><rect x="80" y="22" width="10" height="10" rx="2"/>
+                <rect x="50" y="34" width="10" height="10" rx="2"/><rect x="62" y="34" width="10" height="10" rx="2"/><rect x="74" y="34" width="10" height="10" rx="2"/><rect x="86" y="34" width="10" height="10" rx="2"/>
+                <rect x="44" y="46" width="10" height="10" rx="2"/><rect x="56" y="46" width="10" height="10" rx="2"/><rect x="68" y="46" width="10" height="10" rx="2"/><rect x="80" y="46" width="10" height="10" rx="2"/><rect x="92" y="46" width="10" height="10" rx="2"/>
+                <rect x="50" y="58" width="10" height="10" rx="2"/><rect x="62" y="58" width="10" height="10" rx="2"/><rect x="74" y="58" width="10" height="10" rx="2"/><rect x="86" y="58" width="10" height="10" rx="2"/>
+                <!-- thin lower tail -->
+                <rect x="68" y="72" width="10" height="10" rx="2"/><rect x="80" y="72" width="10" height="10" rx="2"/>
+                <rect x="68" y="84" width="10" height="10" rx="2"/>
+                <rect x="68" y="96" width="10" height="10" rx="2"/>
+                <rect x="68" y="108" width="10" height="10" rx="2"/>
+                <rect x="68" y="120" width="10" height="10" rx="2"/>
+              </g>
+              <path d="M118 120 L118 60" stroke="#d97706" stroke-width="1.5" stroke-dasharray="4 3"/>
+              <path d="M114 65 L118 58 L122 65" fill="none" stroke="#d97706" stroke-width="1.5"/>
+              <text x="124" y="92" font-size="8" fill="#d97706" font-family="Cairo, sans-serif" font-weight="700">short</text>
+              <text x="122" y="102" font-size="8" fill="#d97706" font-family="Cairo, sans-serif" font-weight="700">cover</text>
+            </svg>
+          </div>
+          <div class="shape-body">
+            <p class="shape-tag tag-teal">Short covering</p>
+            <h3>P-Shaped</h3>
+            <p>A narrow lower tail with a wide upper area. Price moved down early, then rallied and spent time higher. This often reflects <strong>short covering</strong> - a rally driven by shorts exiting rather than strong new buying.</p>
+            <p class="shape-meaning"><strong>Meaning:</strong> potential top-heaviness. Watch if the upper area holds on the next session.</p>
+          </div>
+        </article>
+
+        <article class="shape-card card">
+          <div class="shape-visual">
+            <svg viewBox="0 0 160 160" width="160" height="160" aria-label="b-shaped profile illustration">
+              <rect x="0" y="0" width="160" height="160" rx="12" fill="#f7faf9"/>
+              <g fill="#d97706" opacity="0.85">
+                <!-- thin upper tail -->
+                <rect x="68" y="20" width="10" height="10" rx="2"/>
+                <rect x="68" y="32" width="10" height="10" rx="2"/>
+                <rect x="68" y="44" width="10" height="10" rx="2"/>
+                <rect x="68" y="56" width="10" height="10" rx="2"/>
+                <rect x="68" y="68" width="10" height="10" rx="2"/><rect x="80" y="68" width="10" height="10" rx="2"/>
+                <!-- lower fat area (b) -->
+                <rect x="50" y="82" width="10" height="10" rx="2"/><rect x="62" y="82" width="10" height="10" rx="2"/><rect x="74" y="82" width="10" height="10" rx="2"/><rect x="86" y="82" width="10" height="10" rx="2"/>
+                <rect x="44" y="94" width="10" height="10" rx="2"/><rect x="56" y="94" width="10" height="10" rx="2"/><rect x="68" y="94" width="10" height="10" rx="2"/><rect x="80" y="94" width="10" height="10" rx="2"/><rect x="92" y="94" width="10" height="10" rx="2"/>
+                <rect x="50" y="106" width="10" height="10" rx="2"/><rect x="62" y="106" width="10" height="10" rx="2"/><rect x="74" y="106" width="10" height="10" rx="2"/><rect x="86" y="106" width="10" height="10" rx="2"/>
+                <rect x="56" y="118" width="10" height="10" rx="2"/><rect x="68" y="118" width="10" height="10" rx="2"/><rect x="80" y="118" width="10" height="10" rx="2"/>
+              </g>
+              <path d="M118 30 L118 86" stroke="#2f6fed" stroke-width="1.5" stroke-dasharray="4 3"/>
+              <path d="M114 81 L118 88 L122 81" fill="none" stroke="#2f6fed" stroke-width="1.5"/>
+              <text x="124" y="56" font-size="8" fill="#2f6fed" font-family="Cairo, sans-serif" font-weight="700">long</text>
+              <text x="120" y="66" font-size="8" fill="#2f6fed" font-family="Cairo, sans-serif" font-weight="700">liquid.</text>
+            </svg>
+          </div>
+          <div class="shape-body">
+            <p class="shape-tag tag-amber">Long liquidation</p>
+            <h3>b-Shaped</h3>
+            <p>A narrow upper tail with a wide lower area. Price moved up early, then sold off and spent time lower. This often reflects <strong>long liquidation</strong> - a selloff driven by longs exiting.</p>
+            <p class="shape-meaning"><strong>Meaning:</strong> potential bottom-heaviness. Watch if the lower area holds on the next session.</p>
+          </div>
+        </article>
+
+        <article class="shape-card card">
+          <div class="shape-visual">
+            <svg viewBox="0 0 160 160" width="160" height="160" aria-label="B-shaped double distribution profile illustration">
+              <rect x="0" y="0" width="160" height="160" rx="12" fill="#f7faf9"/>
+              <g fill="#6366f1" opacity="0.85">
+                <!-- upper distribution -->
+                <rect x="62" y="16" width="10" height="10" rx="2"/><rect x="74" y="16" width="10" height="10" rx="2"/>
+                <rect x="56" y="28" width="10" height="10" rx="2"/><rect x="68" y="28" width="10" height="10" rx="2"/><rect x="80" y="28" width="10" height="10" rx="2"/>
+                <rect x="50" y="40" width="10" height="10" rx="2"/><rect x="62" y="40" width="10" height="10" rx="2"/><rect x="74" y="40" width="10" height="10" rx="2"/><rect x="86" y="40" width="10" height="10" rx="2"/>
+                <rect x="56" y="52" width="10" height="10" rx="2"/><rect x="68" y="52" width="10" height="10" rx="2"/><rect x="80" y="52" width="10" height="10" rx="2"/>
+                <!-- single print gap -->
+                <rect x="68" y="66" width="10" height="10" rx="2" fill="#e11d48" opacity="0.7"/>
+                <!-- lower distribution -->
+                <rect x="56" y="80" width="10" height="10" rx="2"/><rect x="68" y="80" width="10" height="10" rx="2"/><rect x="80" y="80" width="10" height="10" rx="2"/>
+                <rect x="50" y="92" width="10" height="10" rx="2"/><rect x="62" y="92" width="10" height="10" rx="2"/><rect x="74" y="92" width="10" height="10" rx="2"/><rect x="86" y="92" width="10" height="10" rx="2"/>
+                <rect x="56" y="104" width="10" height="10" rx="2"/><rect x="68" y="104" width="10" height="10" rx="2"/><rect x="80" y="104" width="10" height="10" rx="2"/>
+                <rect x="62" y="116" width="10" height="10" rx="2"/><rect x="74" y="116" width="10" height="10" rx="2"/>
+              </g>
+              <text x="108" y="74" font-size="7.5" fill="#e11d48" font-family="Cairo, sans-serif" font-weight="700">single prints</text>
+            </svg>
+          </div>
+          <div class="shape-body">
+            <p class="shape-tag tag-indigo">Two auctions</p>
+            <h3>B-Shaped (Double Distribution)</h3>
+            <p>Two separate D-shaped areas stacked vertically, connected by single prints. The market found value in one area, then broke away and found a <strong>second area of value</strong>.</p>
+            <p class="shape-meaning"><strong>Meaning:</strong> initiative move + new balance. The single-print zone is a key reference.</p>
+          </div>
+        </article>
+      </div>
+
+      <div class="note-bar">
+        <div class="note-bar-icon" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M12 9v5m0 3h.01M10.3 4.5l-7.4 12.8A2 2 0 0 0 4.6 20h14.8a2 2 0 0 0 1.7-2.7l-7.4-12.8a2 2 0 0 0-3.4 0Z" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+        </div>
+        <p><strong>Important nuance:</strong> P and b shapes describe <em>what happened</em> during the session (short covering / long liquidation). They do not guarantee the next move. Always confirm with the next day's open and value area relationship.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Day Types -->
+  <section class="section section-soft section-anchor reveal" id="day-types">
+    <div class="container">
+      <div class="section-header section-header-split">
+        <div>
+          <p class="eyebrow"><span class="eyebrow-line"></span>06 / Day Types</p>
+          <h2 class="section-title">Day types &amp; <span class="text-accent">market context</span></h2>
+        </div>
+        <p class="section-lead">Day type classification helps you understand who controlled the session and what to expect next. The key variables are the <strong>Initial Balance</strong>, <strong>range extension</strong>, and where <strong>value develops</strong>.</p>
+      </div>
+
+      <div class="daytype-layout">
+        <div class="daytype-list">
+          <button class="daytype-btn active" data-day="normal">
+            <span class="daytype-name">Normal Day</span>
+            <span class="daytype-desc">Balanced, wide IB, limited extension</span>
+          </button>
+          <button class="daytype-btn" data-day="normal-variation">
+            <span class="daytype-name">Normal Variation</span>
+            <span class="daytype-desc">Early balance, then extension</span>
+          </button>
+          <button class="daytype-btn" data-day="trend">
+            <span class="daytype-name">Trend Day</span>
+            <span class="daytype-desc">Strong directional conviction</span>
+          </button>
+          <button class="daytype-btn" data-day="double">
+            <span class="daytype-name">Double Distribution</span>
+            <span class="daytype-desc">Two separate value areas</span>
+          </button>
+          <button class="daytype-btn" data-day="neutral">
+            <span class="daytype-name">Neutral Day</span>
+            <span class="daytype-desc">Range extension both ways</span>
+          </button>
+          <button class="daytype-btn" data-day="non-trend">
+            <span class="daytype-name">Non-Trend / Narrow IB</span>
+            <span class="daytype-desc">Small IB, breakout potential</span>
+          </button>
+        </div>
+
+        <div class="daytype-detail card" id="daytypeDetail">
+          <div class="daytype-detail-head">
+            <p class="daytype-kicker" id="dayKicker">Common / Balanced</p>
+            <h3 id="dayTitle">Normal Day</h3>
+          </div>
+          <p class="daytype-summary" id="daySummary">A Normal Day shows a relatively wide Initial Balance that contains most of the session. There is little or no range extension. The market spends the day rotating around a fair price, building a clear D-shaped profile.</p>
+          <div class="daytype-columns">
+            <div>
+              <h4>Characteristics</h4>
+              <ul class="check-list" id="dayChars">
+                <li>Wide Initial Balance (often ~80%+ of range).</li>
+                <li>Little to no range extension.</li>
+                <li>POC near the middle of the profile.</li>
+                <li>Clear value area and balanced rotation.</li>
+              </ul>
+            </div>
+            <div>
+              <h4>What it tells you</h4>
+              <ul class="check-list check-list-amber" id="dayTells">
+                <li>Both sides agreed on value; no strong initiative.</li>
+                <li>Good environment for mean-reversion trades.</li>
+                <li>Expect the extremes to be responsive (fade edges).</li>
+                <li>A break next session may be meaningful if value shifts.</li>
+              </ul>
+            </div>
+          </div>
+          <div class="daytype-meter">
+            <div class="meter-row">
+              <span class="meter-label">Directional conviction</span>
+              <div class="meter-track"><div class="meter-fill" id="meterConviction" style="width:20%"></div></div>
+              <span class="meter-val" id="meterConvictionVal">Low</span>
+            </div>
+            <div class="meter-row">
+              <span class="meter-label">Balance / rotation</span>
+              <div class="meter-track"><div class="meter-fill meter-fill-teal" id="meterBalance" style="width:90%"></div></div>
+              <span class="meter-val" id="meterBalanceVal">High</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Charts Explained -->
+  <section class="section section-anchor reveal" id="charts">
+    <div class="container">
+      <div class="section-header section-header-split">
+        <div>
+          <p class="eyebrow"><span class="eyebrow-line"></span>07 / Charts Explained</p>
+          <h2 class="section-title">Read the chart like a <span class="text-accent">profile trader</span></h2>
+        </div>
+        <p class="section-lead">These visual examples show how to read Market Profile charts in practice. Use them as a reference for structure, acceptance/rejection, and day-to-day context.</p>
+      </div>
+
+      <div class="chart-guide-grid">
+        <article class="card chart-card chart-card-wide">
+          <div class="chart-card-head">
+            <div>
+              <p class="chart-kicker">Chart 1</p>
+              <h3>Anatomy of a TPO profile</h3>
+              <p class="chart-desc">A labeled session profile showing the key references traders mark before making decisions.</p>
+            </div>
+            <span class="chart-badge">Reading structure</span>
+          </div>
+          <div class="anatomy-layout">
+            <div class="anatomy-chart" aria-label="Annotated TPO profile chart">
+              <div class="anatomy-price-col">
+                <span>106.00</span>
+                <span>105.75</span>
+                <span>105.50</span>
+                <span>105.25</span>
+                <span>105.00</span>
+                <span>104.75</span>
+                <span>104.50</span>
+                <span>104.25</span>
+                <span>104.00</span>
+                <span>103.75</span>
+                <span>103.50</span>
+              </div>
+              <div class="anatomy-rows">
+                <div class="anatomy-row"><div class="anatomy-cells"><span class="tpo tpo-single">F</span></div><span class="anatomy-note note-rose">Selling tail (rejection)</span></div>
+                <div class="anatomy-row"><div class="anatomy-cells"><span class="tpo">E</span><span class="tpo">F</span></div></div>
+                <div class="anatomy-row"><div class="anatomy-cells"><span class="tpo">E</span><span class="tpo">F</span><span class="tpo">G</span></div><span class="anatomy-note note-amber">Range extension</span></div>
+                <div class="anatomy-row"><div class="anatomy-cells"><span class="tpo ib">B</span><span class="tpo">E</span><span class="tpo">F</span><span class="tpo">G</span></div></div>
+                <div class="anatomy-row anatomy-va-top"><div class="anatomy-cells"><span class="tpo ib">A</span><span class="tpo ib">B</span><span class="tpo">D</span><span class="tpo">E</span><span class="tpo">G</span></div><span class="anatomy-note note-blue">VAH (value area high)</span></div>
+                <div class="anatomy-row anatomy-va"><div class="anatomy-cells"><span class="tpo ib">A</span><span class="tpo ib">B</span><span class="tpo">C</span><span class="tpo">D</span><span class="tpo">E</span><span class="tpo">G</span></div></div>
+                <div class="anatomy-row anatomy-poc"><div class="anatomy-cells"><span class="tpo ib">A</span><span class="tpo ib">B</span><span class="tpo">C</span><span class="tpo">D</span><span class="tpo">E</span><span class="tpo">F</span><span class="tpo">G</span></div><span class="anatomy-note note-teal">POC (most time at price)</span></div>
+                <div class="anatomy-row anatomy-va"><div class="anatomy-cells"><span class="tpo ib">A</span><span class="tpo ib">B</span><span class="tpo">C</span><span class="tpo">D</span><span class="tpo">F</span></div></div>
+                <div class="anatomy-row anatomy-va-bot"><div class="anatomy-cells"><span class="tpo ib">A</span><span class="tpo">C</span><span class="tpo">D</span></div><span class="anatomy-note note-blue">VAL (value area low)</span></div>
+                <div class="anatomy-row"><div class="anatomy-cells"><span class="tpo">C</span></div><span class="anatomy-note note-slate">Single print (fast move)</span></div>
+                <div class="anatomy-row"><div class="anatomy-cells"><span class="tpo tpo-single">C</span></div><span class="anatomy-note note-rose">Buying tail (rejection)</span></div>
+              </div>
+            </div>
+            <div class="anatomy-legend">
+              <div class="anatomy-legend-item"><span class="swatch swatch-ib"></span><div><strong>Initial Balance (A-B)</strong><p>First hour range. Use it as the session's baseline.</p></div></div>
+              <div class="anatomy-legend-item"><span class="swatch swatch-va"></span><div><strong>Value Area (VAH-VAL)</strong><p>Where ~70% of TPOs formed (accepted value).</p></div></div>
+              <div class="anatomy-legend-item"><span class="swatch swatch-poc"></span><div><strong>POC</strong><p>The fairest price and key magnet/reference.</p></div></div>
+              <div class="anatomy-legend-item"><span class="swatch swatch-single"></span><div><strong>Tails / Single Prints</strong><p>Rejection or fast movement through price.</p></div></div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card chart-card">
+          <div class="chart-card-head">
+            <div>
+              <p class="chart-kicker">Chart 2</p>
+              <h3>Acceptance vs. rejection</h3>
+              <p class="chart-desc">The same level can produce two very different outcomes. Time is the confirmation.</p>
+            </div>
+          </div>
+          <div class="compare-mini-grid">
+            <div class="mini-chart-panel">
+              <p class="mini-chart-title"><span class="mini-status status-accept">Acceptance</span></p>
+              <div class="mini-profile">
+                <div class="mini-row"><span class="mini-price">105.00</span><div class="mini-cells"><span class="tpo">D</span><span class="tpo">E</span></div></div>
+                <div class="mini-row"><span class="mini-price">104.75</span><div class="mini-cells"><span class="tpo">C</span><span class="tpo">D</span><span class="tpo">E</span></div></div>
+                <div class="mini-row mini-row-level"><span class="mini-price">104.50</span><div class="mini-cells"><span class="tpo ib">A</span><span class="tpo ib">B</span><span class="tpo">C</span><span class="tpo">D</span></div><span class="mini-level">VAH</span></div>
+                <div class="mini-row mini-row-va"><span class="mini-price">104.25</span><div class="mini-cells"><span class="tpo ib">A</span><span class="tpo ib">B</span><span class="tpo">C</span></div></div>
+                <div class="mini-row mini-row-va"><span class="mini-price">104.00</span><div class="mini-cells"><span class="tpo ib">A</span><span class="tpo ib">B</span></div></div>
+              </div>
+              <p class="mini-chart-note">Price holds above VAH and builds time. Buyers gained acceptance.</p>
+            </div>
+            <div class="mini-chart-panel">
+              <p class="mini-chart-title"><span class="mini-status status-reject">Rejection</span></p>
+              <div class="mini-profile">
+                <div class="mini-row"><span class="mini-price">105.00</span><div class="mini-cells"><span class="tpo tpo-single">D</span></div></div>
+                <div class="mini-row"><span class="mini-price">104.75</span><div class="mini-cells"><span class="tpo">D</span></div></div>
+                <div class="mini-row mini-row-level"><span class="mini-price">104.50</span><div class="mini-cells"><span class="tpo ib">A</span><span class="tpo ib">B</span><span class="tpo">C</span><span class="tpo">D</span></div><span class="mini-level">VAH</span></div>
+                <div class="mini-row mini-row-va"><span class="mini-price">104.25</span><div class="mini-cells"><span class="tpo ib">A</span><span class="tpo ib">B</span><span class="tpo">C</span><span class="tpo">D</span></div></div>
+                <div class="mini-row mini-row-va"><span class="mini-price">104.00</span><div class="mini-cells"><span class="tpo ib">A</span><span class="tpo ib">B</span><span class="tpo">C</span></div></div>
+              </div>
+              <p class="mini-chart-note">Price probes above VAH but fails to build time. It returns to value.</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="card chart-card">
+          <div class="chart-card-head">
+            <div>
+              <p class="chart-kicker">Chart 3</p>
+              <h3>Value migration (context)</h3>
+              <p class="chart-desc">Compare today's value to yesterday's value to see if the market is trending or balancing.</p>
+            </div>
+          </div>
+          <div class="migration-grid">
+            <div class="migration-case">
+              <p class="migration-title">Higher value</p>
+              <div class="migration-bars">
+                <div class="mig-col"><span class="mig-label">Yday</span><div class="mig-track"><div class="mig-box" style="bottom:18%;height:34%;"></div><span class="mig-poc" style="bottom:33%;"></span></div></div>
+                <div class="mig-col"><span class="mig-label">Today</span><div class="mig-track"><div class="mig-box mig-box-today" style="bottom:42%;height:34%;"></div><span class="mig-poc" style="bottom:57%;"></span></div></div>
+              </div>
+              <p class="migration-note">Bullish migration: buyers accepted higher prices.</p>
+            </div>
+            <div class="migration-case">
+              <p class="migration-title">Overlapping value</p>
+              <div class="migration-bars">
+                <div class="mig-col"><span class="mig-label">Yday</span><div class="mig-track"><div class="mig-box" style="bottom:30%;height:34%;"></div><span class="mig-poc" style="bottom:45%;"></span></div></div>
+                <div class="mig-col"><span class="mig-label">Today</span><div class="mig-track"><div class="mig-box mig-box-today" style="bottom:26%;height:34%;"></div><span class="mig-poc" style="bottom:41%;"></span></div></div>
+              </div>
+              <p class="migration-note">Balance: market is still negotiating the same area.</p>
+            </div>
+            <div class="migration-case">
+              <p class="migration-title">Lower value</p>
+              <div class="migration-bars">
+                <div class="mig-col"><span class="mig-label">Yday</span><div class="mig-track"><div class="mig-box" style="bottom:44%;height:34%;"></div><span class="mig-poc" style="bottom:59%;"></span></div></div>
+                <div class="mig-col"><span class="mig-label">Today</span><div class="mig-track"><div class="mig-box mig-box-today" style="bottom:18%;height:34%;"></div><span class="mig-poc" style="bottom:33%;"></span></div></div>
+              </div>
+              <p class="migration-note">Bearish migration: sellers accepted lower prices.</p>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <div class="chart-guide-grid chart-guide-grid-secondary">
+        <article class="card chart-card">
+          <div class="chart-card-head">
+            <div>
+              <p class="chart-kicker">Chart 4</p>
+              <h3>Worked example: bullish trend day</h3>
+              <p class="chart-desc">A simple step-by-step read showing how structure, initiative, and value migration align.</p>
+            </div>
+            <span class="chart-badge">Case study</span>
+          </div>
+          <div class="worked-example">
+            <div class="worked-chart" aria-label="Worked example trend day profile">
+              <div class="worked-y">
+                <span>106.50</span><span>106.25</span><span>106.00</span><span>105.75</span><span>105.50</span><span>105.25</span><span>105.00</span><span>104.75</span><span>104.50</span>
+              </div>
+              <div class="worked-rows">
+                <div class="worked-row"><div class="worked-cells"><span class="tpo">J</span><span class="tpo">K</span></div><span class="worked-tag tag-amber">Close near high</span></div>
+                <div class="worked-row"><div class="worked-cells"><span class="tpo">I</span><span class="tpo">J</span><span class="tpo">K</span></div></div>
+                <div class="worked-row worked-poc"><div class="worked-cells"><span class="tpo">H</span><span class="tpo">I</span><span class="tpo">J</span><span class="tpo">K</span></div><span class="worked-tag tag-teal">Upper POC / value migration</span></div>
+                <div class="worked-row worked-va"><div class="worked-cells"><span class="tpo">G</span><span class="tpo">H</span><span class="tpo">I</span><span class="tpo">J</span></div></div>
+                <div class="worked-row worked-va"><div class="worked-cells"><span class="tpo">E</span><span class="tpo">F</span><span class="tpo">G</span><span class="tpo">H</span></div><span class="worked-tag tag-blue">Value builds higher</span></div>
+                <div class="worked-row worked-ib"><div class="worked-cells"><span class="tpo ib">B</span><span class="tpo">D</span><span class="tpo">E</span><span class="tpo">F</span></div><span class="worked-tag tag-slate">IB high breaks</span></div>
+                <div class="worked-row worked-ib"><div class="worked-cells"><span class="tpo ib">A</span><span class="tpo ib">B</span><span class="tpo">C</span><span class="tpo">D</span></div></div>
+                <div class="worked-row worked-ib"><div class="worked-cells"><span class="tpo ib">A</span><span class="tpo ib">B</span><span class="tpo">C</span></div><span class="worked-tag tag-slate">Initial Balance</span></div>
+                <div class="worked-row"><div class="worked-cells"><span class="tpo ib">A</span></div><span class="worked-tag tag-rose">No strong buying tail</span></div>
+              </div>
+            </div>
+            <div class="worked-steps-wrap">
+              <p class="worked-steps-title"><span class="worked-steps-kicker">How to read this chart</span>Step-by-step profile read</p>
+              <ol class="worked-steps">
+                <li class="worked-step"><span class="worked-step-n">1</span><div><strong>Open &amp; build the IB</strong><p>A-B create a narrow base. This defines the early range and the first reference for the session.</p></div></li>
+                <li class="worked-step"><span class="worked-step-n">2</span><div><strong>See initiative break</strong><p>Price pushes above IB and does not immediately fall back, showing active buyer initiative.</p></div></li>
+                <li class="worked-step"><span class="worked-step-n">3</span><div><strong>Confirm acceptance</strong><p>Later periods (E-H) build time above the break. This is more important than the breakout candle itself.</p></div></li>
+                <li class="worked-step"><span class="worked-step-n">4</span><div><strong>Track value migration</strong><p>POC/value shifts upward, which confirms the auction is accepting higher prices.</p></div></li>
+                <li class="worked-step"><span class="worked-step-n">5</span><div><strong>Read the close in context</strong><p>Close near the high supports continuation bias, but the next open should confirm (hold above value or pull back and hold).</p></div></li>
+              </ol>
+            </div>
+          </div>
+        </article>
+
+        <article class="card chart-card">
+          <div class="chart-card-head">
+            <div>
+              <p class="chart-kicker">Chart 5</p>
+              <h3>Poor high and naked POC</h3>
+              <p class="chart-desc">Two common references that often attract future price action.</p>
+            </div>
+            <span class="chart-badge">Reference levels</span>
+          </div>
+          <div class="reference-chart">
+            <div class="reference-chart-visual" aria-label="Poor high and naked POC example">
+              <div class="ref-y">
+                <span>105.00</span><span>104.75</span><span>104.50</span><span>104.25</span><span>104.00</span><span>103.75</span><span>103.50</span><span>103.25</span>
+              </div>
+              <div class="ref-rows">
+                <div class="ref-row ref-poor-high"><div class="ref-cells"><span class="tpo">G</span><span class="tpo">H</span><span class="tpo">H</span></div><span class="ref-note note-amber">Poor high (no tail)</span></div>
+                <div class="ref-row"><div class="ref-cells"><span class="tpo">F</span><span class="tpo">G</span><span class="tpo">H</span></div></div>
+                <div class="ref-row"><div class="ref-cells"><span class="tpo">E</span><span class="tpo">F</span><span class="tpo">G</span><span class="tpo">H</span></div></div>
+                <div class="ref-row"><div class="ref-cells"><span class="tpo ib">B</span><span class="tpo">E</span><span class="tpo">F</span><span class="tpo">G</span></div></div>
+                <div class="ref-row ref-naked-poc"><div class="ref-cells"><span class="tpo ib">A</span><span class="tpo ib">B</span><span class="tpo">C</span><span class="tpo">D</span><span class="tpo">E</span><span class="tpo">F</span></div><span class="ref-note note-teal">Naked POC (unvisited)</span></div>
+                <div class="ref-row"><div class="ref-cells"><span class="tpo ib">A</span><span class="tpo ib">B</span><span class="tpo">C</span><span class="tpo">D</span><span class="tpo">E</span></div></div>
+                <div class="ref-row"><div class="ref-cells"><span class="tpo ib">A</span><span class="tpo">C</span><span class="tpo">D</span></div></div>
+                <div class="ref-row"><div class="ref-cells"><span class="tpo tpo-single">C</span></div><span class="ref-note note-rose">Buying tail / excess</span></div>
+              </div>
+            </div>
+            <div class="reference-explain">
+              <p class="reference-explain-title">What these references mean</p>
+              <div class="reference-explain-grid">
+                <div class="reference-explain-item">
+                  <span class="ref-chip ref-chip-amber">Structure</span>
+                  <h4>Poor High</h4>
+                  <p>The top is flat with no excess/tail. It suggests weak auction completion and may be revisited.</p>
+                  <p class="ref-action"><strong>Use:</strong> mark it as a revisit level, not a short signal.</p>
+                </div>
+                <div class="reference-explain-item">
+                  <span class="ref-chip ref-chip-teal">Magnet</span>
+                  <h4>Naked POC</h4>
+                  <p>A POC from a prior session that price has not retested. It can act as a magnet until "repaired."</p>
+                  <p class="ref-action"><strong>Use:</strong> watch for reaction/acceptance when price returns.</p>
+                </div>
+                <div class="reference-explain-item">
+                  <span class="ref-chip ref-chip-slate">Execution</span>
+                  <h4>How to trade it</h4>
+                  <p>Treat both as <strong>context references</strong>. They gain strength when aligned with value, trend, and acceptance.</p>
+                  <p class="ref-action"><strong>Avoid:</strong> trading the level blindly without confirmation.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <div class="card chart-compare-card">
+        <div class="chart-card-head">
+          <div>
+            <p class="chart-kicker">Chart context</p>
+            <h3>TPO vs Volume Profile vs Candles</h3>
+            <p class="chart-desc">Use the right chart for the right question. These tools are strongest when combined.</p>
+          </div>
+        </div>
+        <div class="compare-table-wrap">
+          <table class="compare-table compare-tools-table">
+            <thead>
+              <tr>
+                <th>Tool</th>
+                <th>Measures</th>
+                <th>Best for</th>
+                <th>Limit</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>TPO / Market Profile</strong></td>
+                <td>Time spent at each price (acceptance)</td>
+                <td>Value, balance/imbalance, auction context, references</td>
+                <td>Does not show actual volume size</td>
+              </tr>
+              <tr>
+                <td><strong>Volume Profile</strong></td>
+                <td>Volume traded at each price</td>
+                <td>High/low volume nodes, liquidity areas</td>
+                <td>Does not show how long price was accepted</td>
+              </tr>
+              <tr>
+                <td><strong>Candlestick chart</strong></td>
+                <td>Price movement over time (OHLC)</td>
+                <td>Momentum, patterns, timing, price action</td>
+                <td>Hides where value/participation built inside the range</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="chart-reading-tips card">
+        <div class="chart-reading-left">
+          <p class="calc-label">Quick chart reading rule</p>
+          <h3>Ask 3 questions on every profile</h3>
+        </div>
+        <div class="chart-reading-questions">
+          <div class="reading-q"><span class="reading-n">1</span><p><strong>Where is value?</strong> Find POC, VAH, and VAL first.</p></div>
+          <div class="reading-q"><span class="reading-n">2</span><p><strong>Who is in control?</strong> Look for initiative extension, tails, and migration.</p></div>
+          <div class="reading-q"><span class="reading-n">3</span><p><strong>Is price accepted or rejected?</strong> That decides continuation vs. rotation.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Trading & Application -->
+  <section class="section section-anchor reveal" id="trading">
+    <div class="container">
+      <div class="section-header section-header-split">
+        <div>
+          <p class="eyebrow"><span class="eyebrow-line"></span>08 / Application</p>
+          <h2 class="section-title">How to trade with <span class="text-accent">TPO</span></h2>
+        </div>
+        <p class="section-lead">TPO is not a buy/sell signal generator. It is a <strong>context framework</strong>. It tells you where value is, who is in control, and which references matter - so you can build trades around structure instead of guesses.</p>
+      </div>
+
+      <div class="trading-grid">
+        <div class="card trade-card">
+          <div class="trade-icon icon-teal">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 12h5l2 7 3-14 2 7h4" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <h3>1. Identify the context first</h3>
+          <p>Before looking for entries, ask: is the market <strong>balanced</strong> or <strong>imbalanced</strong>? Is value migrating higher, lower, or overlapping? Context decides whether you should fade extremes or follow initiative.</p>
+          <div class="trade-rule"><span class="rule-label">Rule of thumb</span>Balance = fade. Imbalance = go with the move (after confirmation).</div>
+        </div>
+
+        <div class="card trade-card">
+          <div class="trade-icon icon-blue">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3v18M7 8l5-5 5 5M7 16l5 5 5-5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <h3>2. Use value as your compass</h3>
+          <p>The previous session's <strong>VAH, VAL, and POC</strong> are key reference points. Where the market opens and trades relative to yesterday's value tells you a lot about the current auction.</p>
+          <ul class="component-list">
+            <li><strong>Open above value + hold</strong> → bullish bias.</li>
+            <li><strong>Open below value + hold</strong> → bearish bias.</li>
+            <li><strong>Open inside value</strong> → expect rotation; wait for a break.</li>
+          </ul>
+        </div>
+
+        <div class="card trade-card">
+          <div class="trade-icon icon-amber">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M9 12l2 2 4-5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/><circle cx="12" cy="12" r="8" stroke="currentColor" stroke-width="1.6"/></svg>
+          </div>
+          <h3>3. Acceptance vs. rejection</h3>
+          <p>This is the most important TPO concept for execution. When price moves to a new level, watch how the market responds.</p>
+          <ul class="component-list">
+            <li><strong>Acceptance:</strong> price builds time (TPOs) outside a reference → the move is real; look for continuation.</li>
+            <li><strong>Rejection:</strong> price probes a level and quickly returns → the move failed; look for rotation back to value/POC.</li>
+          </ul>
+        </div>
+
+        <div class="card trade-card">
+          <div class="trade-icon icon-rose">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3 4 7v5c0 5 3.5 7.5 8 9 4.5-1.5 8-4 8-9V7l-8-4Z" stroke="currentColor" stroke-width="1.6"/><path d="m9 12 2 2 4-5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+          </div>
+          <h3>4. Define risk with structure</h3>
+          <p>TPO gives you objective invalidation points. Place risk behind the reference that would prove your idea wrong.</p>
+          <ul class="component-list">
+            <li>Long from VAL? Risk below VAL / below the buying tail.</li>
+            <li>Short from VAH? Risk above VAH / above the selling tail.</li>
+            <li>Breakout trade? Risk back inside the value area (failed acceptance).</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Open types -->
+      <div class="subsection">
+        <div class="subsection-header">
+          <div>
+            <p class="sub-eyebrow">Opening context</p>
+            <h3 class="subsection-title">The 4 open types</h3>
+          </div>
+          <p class="subsection-lead">How the session opens gives early clues about who is in control. Combine the open type with the previous day's value area for powerful context.</p>
+        </div>
+        <div class="open-grid">
+          <div class="open-card">
+            <div class="open-name"><span class="open-dot dot-rose"></span>Open Drive</div>
+            <p>The market opens and moves aggressively in one direction with no pullback. Strongest initiative signal. Often forms a tail at the open.</p>
+          </div>
+          <div class="open-card">
+            <div class="open-name"><span class="open-dot dot-amber"></span>Open Test Drive</div>
+            <p>The market opens, tests a known level (e.g., yesterday's high/low), then drives away from it. Confirms rejection of the test level.</p>
+          </div>
+          <div class="open-card">
+            <div class="open-name"><span class="open-dot dot-blue"></span>Open Rejection Reverse</div>
+            <p>The market opens, moves one way, meets rejection, and reverses through the open. Shows the opposite side taking control.</p>
+          </div>
+          <div class="open-card">
+            <div class="open-name"><span class="open-dot dot-teal"></span>Open Auction</div>
+            <p>No clear initial direction - the market auctions back and forth around the open. Signals balance; wait for the IB to form before committing.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Playbook -->
+      <div class="subsection">
+        <div class="subsection-header">
+          <div>
+            <p class="sub-eyebrow">Practical playbook</p>
+            <h3 class="subsection-title">Common TPO trade setups</h3>
+          </div>
+          <p class="subsection-lead">These are structural setups, not guarantees. Always combine them with context, risk management, and your own execution rules.</p>
+        </div>
+        <div class="playbook-grid">
+          <div class="playbook-card card">
+            <div class="playbook-top">
+              <span class="playbook-type type-mean">Mean Reversion</span>
+              <h4>Fade the value area extreme</h4>
+            </div>
+            <p>In a balanced market, when price tests VAH/VAL and shows rejection (fails to build time outside), target the POC and then the opposite VA extreme.</p>
+            <div class="playbook-meta">
+              <span><strong>Trigger:</strong> Rejection at VAH/VAL</span>
+              <span><strong>Target:</strong> POC → opposite VA</span>
+              <span><strong>Invalidation:</strong> Acceptance outside VA</span>
+            </div>
+          </div>
+          <div class="playbook-card card">
+            <div class="playbook-top">
+              <span class="playbook-type type-trend">Trend / Initiative</span>
+              <h4>Breakout with acceptance</h4>
+            </div>
+            <p>When price breaks beyond the IB or prior value area and <em>builds value</em> outside it, the breakout is accepted. Look for continuation in the direction of value migration.</p>
+            <div class="playbook-meta">
+              <span><strong>Trigger:</strong> Time/volume accepted outside VA</span>
+              <span><strong>Target:</strong> IB multiples / next reference</span>
+              <span><strong>Invalidation:</strong> Return inside VA</span>
+            </div>
+          </div>
+          <div class="playbook-card card">
+            <div class="playbook-top">
+              <span class="playbook-type type-repair">Auction Repair</span>
+              <h4>Single-print fill</h4>
+            </div>
+            <p>Single prints represent an inefficient move. Price often revisits these areas to "repair" the auction. Use them as magnets/targets, but respect the fact that a strong trend can leave them unfilled for long periods.</p>
+            <div class="playbook-meta">
+              <span><strong>Trigger:</strong> Rotation toward single-print zone</span>
+              <span><strong>Target:</strong> Fill of the single-print area</span>
+              <span><strong>Invalidation:</strong> New acceptance away from zone</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Glossary & Checklist -->
+  <section class="section section-soft section-anchor reveal" id="glossary">
+    <div class="container">
+      <div class="section-header section-header-split">
+        <div>
+          <p class="eyebrow"><span class="eyebrow-line"></span>09 / Reference</p>
+          <h2 class="section-title">Glossary &amp; daily <span class="text-accent">checklist</span></h2>
+        </div>
+        <p class="section-lead">A quick reference you can return to. Use the glossary to keep the language precise, and the checklist to read any session in a consistent, professional way.</p>
+      </div>
+
+      <div class="reference-layout">
+        <div class="card glossary-card">
+          <div class="glossary-head">
+            <h3>Glossary</h3>
+            <p class="glossary-hint">Core TPO / Market Profile terms</p>
+          </div>
+          <div class="glossary-list">
+            <div class="glossary-item"><dt>TPO</dt><dd>Time Price Opportunity - a letter marking that a price traded during a specific time period.</dd></div>
+            <div class="glossary-item"><dt>Market Profile</dt><dd>The charting method that displays TPOs to show price distribution over time.</dd></div>
+            <div class="glossary-item"><dt>POC</dt><dd>Point of Control - the price with the most TPOs; the session's fairest price.</dd></div>
+            <div class="glossary-item"><dt>Value Area (VA)</dt><dd>The range containing roughly 70% of TPOs, bounded by VAH and VAL.</dd></div>
+            <div class="glossary-item"><dt>VAH / VAL</dt><dd>Value Area High / Low - the upper and lower edges of the value area.</dd></div>
+            <div class="glossary-item"><dt>Initial Balance (IB)</dt><dd>The price range of the first two periods (usually the first hour) of the session.</dd></div>
+            <div class="glossary-item"><dt>Range Extension</dt><dd>Price movement beyond the Initial Balance, showing initiative activity.</dd></div>
+            <div class="glossary-item"><dt>Single Prints</dt><dd>Price levels with only one TPO letter, indicating fast movement and low acceptance.</dd></div>
+            <div class="glossary-item"><dt>Buying / Selling Tail</dt><dd>Single prints at an extreme, showing aggressive rejection by buyers (bottom) or sellers (top).</dd></div>
+            <div class="glossary-item"><dt>Rotation</dt><dd>Two-way auctioning around a fair price, typical of balanced markets.</dd></div>
+            <div class="glossary-item"><dt>Migration</dt><dd>When POC and value shift higher or lower across sessions, indicating directional conviction.</dd></div>
+            <div class="glossary-item"><dt>Excess</dt><dd>A sharp tail at an extreme that marks a clear end to the auction in that direction.</dd></div>
+          </div>
+        </div>
+
+        <div class="card checklist-card">
+          <div class="glossary-head">
+            <h3>Daily reading checklist</h3>
+            <p class="glossary-hint">A consistent routine for reading the profile</p>
+          </div>
+          <ol class="checklist">
+            <li class="checklist-item">
+              <span class="check-num">1</span>
+              <div><strong>Mark yesterday's references.</strong><p>Plot the previous session's POC, VAH, VAL, high, and low.</p></div>
+            </li>
+            <li class="checklist-item">
+              <span class="check-num">2</span>
+              <div><strong>Note the open location.</strong><p>Is the market opening above, below, or inside yesterday's value?</p></div>
+            </li>
+            <li class="checklist-item">
+              <span class="check-num">3</span>
+              <div><strong>Observe the open type.</strong><p>Drive, test-drive, rejection-reverse, or auction?</p></div>
+            </li>
+            <li class="checklist-item">
+              <span class="check-num">4</span>
+              <div><strong>Watch the Initial Balance form.</strong><p>Is it wide or narrow? Is price extending beyond it?</p></div>
+            </li>
+            <li class="checklist-item">
+              <span class="check-num">5</span>
+              <div><strong>Track value development.</strong><p>Where is the POC forming? Is value migrating or overlapping?</p></div>
+            </li>
+            <li class="checklist-item">
+              <span class="check-num">6</span>
+              <div><strong>Look for acceptance/rejection.</strong><p>At key levels, is time building outside or is price being rejected back in?</p></div>
+            </li>
+            <li class="checklist-item">
+              <span class="check-num">7</span>
+              <div><strong>Define your plan and risk.</strong><p>Pick the setup that matches context. Place invalidation behind structure.</p></div>
+            </li>
+          </ol>
+          <div class="checklist-note">
+            <p><strong>Pro tip:</strong> The best TPO traders don't predict - they <em>respond</em>. Let the profile develop, read the auction, and act when the market confirms your context.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Common mistakes & FAQ -->
+      <div class="subsection mistakes-subsection">
+        <div class="subsection-header">
+          <div>
+            <p class="sub-eyebrow">Expert notes</p>
+            <h3 class="subsection-title">Common mistakes and quick answers</h3>
+          </div>
+          <p class="subsection-lead">A few practical reminders that separate clean Market Profile reading from common misuse.</p>
+        </div>
+        <div class="mistakes-layout">
+          <div class="card mistakes-card">
+            <div class="glossary-head">
+              <h3>Common mistakes</h3>
+              <p class="glossary-hint">What to avoid when reading TPO</p>
+            </div>
+            <ul class="mistakes-list">
+              <li><strong>Treating POC as a signal.</strong><span>POC is context (fair price), not an automatic buy/sell trigger.</span></li>
+              <li><strong>Ignoring where value forms.</strong><span>A breakout means little without acceptance and value migration.</span></li>
+              <li><strong>Confusing TPO with volume.</strong><span>TPO shows time at price; it does not show contract size.</span></li>
+              <li><strong>Forcing every single print to fill.</strong><span>Single prints often get revisited, but strong trends can leave them open.</span></li>
+              <li><strong>Reading one session in isolation.</strong><span>Always compare to prior VA/POC for context.</span></li>
+              <li><strong>Overcomplicating the chart.</strong><span>Start with IB, VAH/VAL, POC, tails, and day type.</span></li>
+            </ul>
+          </div>
+          <div class="card faq-card">
+            <div class="glossary-head">
+              <h3>Quick FAQ</h3>
+              <p class="glossary-hint">Fast answers for common questions</p>
+            </div>
+            <div class="faq-list">
+              <details class="faq-item">
+                <summary>Is 30 minutes mandatory for TPO periods?</summary>
+                <p>No. 30 minutes is the classic default. Use the period size that fits your market and session.</p>
+              </details>
+              <details class="faq-item">
+                <summary>Does TPO work on stocks, futures, and crypto?</summary>
+                <p>Yes. Market Profile is about auction behavior. The key is using sensible session times and tick sizing.</p>
+              </details>
+              <details class="faq-item">
+                <summary>What is the difference between TPO and Volume Profile?</summary>
+                <p>TPO measures time spent at price. Volume Profile measures traded volume at price. They complement each other.</p>
+              </details>
+              <details class="faq-item">
+                <summary>Is a naked POC guaranteed to be hit?</summary>
+                <p>No. It is a reference/magnet, not a guarantee. Use it with current context and risk management.</p>
+              </details>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Advanced concepts -->
+      <div class="subsection advanced-subsection">
+        <div class="subsection-header">
+          <div>
+            <p class="sub-eyebrow">Go deeper</p>
+            <h3 class="subsection-title">Advanced concepts worth knowing</h3>
+          </div>
+          <p class="subsection-lead">Once you understand the basics, these concepts add depth to your profile reading and help you connect sessions into a bigger picture.</p>
+        </div>
+        <div class="advanced-grid">
+          <div class="advanced-card">
+            <h4>Composite Profiles</h4>
+            <p>Multiple sessions merged into one profile (e.g., weekly, monthly, or a multi-day balance). Composites reveal higher-timeframe value and the bigger auction structure.</p>
+          </div>
+          <div class="advanced-card">
+            <h4>Naked (Unfilled) POC</h4>
+            <p>A previous session's POC that price has not revisited. Naked POCs often act as magnets because the auction left unfinished business at that fair price.</p>
+          </div>
+          <div class="advanced-card">
+            <h4>Poor High / Poor Low</h4>
+            <p>An extreme with no tail (flat top/bottom). It signals weak rejection and suggests price may revisit that level to probe further.</p>
+          </div>
+          <div class="advanced-card">
+            <h4>Merging &amp; Split Profiles</h4>
+            <p>Traders merge profiles when sessions belong to the same auction, or split them when a clear distribution break occurs. This keeps the structure aligned with the real market.</p>
+          </div>
+          <div class="advanced-card">
+            <h4>Value Migration</h4>
+            <p>When VAH/VAL/POC shift higher or lower across sessions, value is migrating. Sustained migration confirms trend; overlapping value confirms balance.</p>
+          </div>
+          <div class="advanced-card">
+            <h4>TPO vs. Volume Profile</h4>
+            <p>TPO measures <em>time</em> at price; Volume Profile measures <em>volume</em> at price. They complement each other - time shows acceptance, volume shows where business was heaviest.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Closing CTA -->
+  <section class="closing reveal">
+    <div class="container closing-inner">
+      <div class="closing-copy">
+        <p class="eyebrow"><span class="eyebrow-line"></span>Put it together</p>
+        <h2>Read the auction.<br><span class="text-accent">Trade with context.</span></h2>
+        <p>TPO gives you a structured way to see what most charts hide: where the market found value, where it rejected price, and how the auction is evolving. Master the basics, review profiles daily, and let context guide your decisions.</p>
+        <a class="btn btn-primary" href="#top">Back to top</a>
+      </div>
+      <div class="closing-pillars">
+        <div class="pillar">
+          <span class="pillar-num">01</span>
+          <div>
+            <h4>Build the profile</h4>
+            <p>Track time at price, period by period.</p>
+          </div>
+        </div>
+        <div class="pillar">
+          <span class="pillar-num">02</span>
+          <div>
+            <h4>Find value</h4>
+            <p>Mark POC, VAH, VAL, IB, and tails.</p>
+          </div>
+        </div>
+        <div class="pillar">
+          <span class="pillar-num">03</span>
+          <div>
+            <h4>Read the auction</h4>
+            <p>Watch for acceptance, rejection, and migration.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <div class="brand-mark">
+          <span class="brand-icon" aria-hidden="true">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect x="3" y="4" width="3" height="3" rx="0.5" fill="#1a7f6b"/>
+              <rect x="3" y="8" width="3" height="3" rx="0.5" fill="#1a7f6b" opacity="0.7"/>
+              <rect x="3" y="12" width="3" height="3" rx="0.5" fill="#1a7f6b" opacity="0.45"/>
+              <rect x="7" y="6" width="3" height="3" rx="0.5" fill="#2f6fed"/>
+              <rect x="7" y="10" width="3" height="3" rx="0.5" fill="#2f6fed" opacity="0.75"/>
+              <rect x="11" y="8" width="3" height="3" rx="0.5" fill="#2f6fed" opacity="0.6"/>
+              <rect x="11" y="12" width="3" height="3" rx="0.5" fill="#2f6fed" opacity="0.85"/>
+              <rect x="15" y="10" width="3" height="3" rx="0.5" fill="#1a7f6b" opacity="0.55"/>
+            </svg>
+          </span>
+          <span class="brand-name">Market Profile <span class="brand-accent">Guide</span></span>
+        </div>
+        <p class="footer-tagline">A professional educational guide to TPO and Market Profile.</p>
+        <p class="footer-credit" aria-label="Credit">
+          <span class="footer-credit-mark" aria-hidden="true">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none"><path d="M12 3l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5-5.8-3.1-5.8 3.1 1.1-6.5L2.6 9.8l6.5-.9L12 3Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
+          </span>
+          <span class="footer-credit-label">Market Profile by</span>
+          <span class="footer-credit-brand">InfinityAlgorithm</span>
+          <span class="footer-credit-sep" aria-hidden="true"></span>
+          <span class="footer-credit-author">ABDERRACHID HAFSI</span>
+        </p>
+      </div>
+      <div class="footer-links">
+        <a href="#overview">Overview</a>
+        <a href="#construction">Construction</a>
+        <a href="#components">Components</a>
+        <a href="#numbers">By the Numbers</a>
+        <a href="#shapes">Shapes</a>
+        <a href="#day-types">Day Types</a>
+        <a href="#charts">Charts</a>
+        <a href="#trading">Trading</a>
+        <a href="#glossary">Glossary</a>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>Educational content only. Nothing on this page is financial advice. Trading involves risk.</p>
+      <p class="footer-copy">&copy; 2026 TPO Market Profile Guide</p>
+    </div>
+  </footer>
+  </main>
+
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 19V5m-6 6 6-6 6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
